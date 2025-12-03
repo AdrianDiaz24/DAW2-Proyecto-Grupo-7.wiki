@@ -1,6 +1,6 @@
-Welcome to MindCare wiki!
+# Welcome to MindCare wiki!
 [(https://deepwiki.com/AdrianDiaz24/DAW2-Proyecto-Grupo-7)](https://deepwiki.com/AdrianDiaz24/DAW2-Proyecto-Grupo-7)
-
+# Sprint Review
 ## Sprint 1 – 7–14 noviembre 2025
 
 ### Datos básicos
